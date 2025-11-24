@@ -1,0 +1,1 @@
+Artem Basko\n101486489\nGit repository created from AWS EC2 instance
